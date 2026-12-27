@@ -42,6 +42,7 @@ impl From<HashBuilderState> for HashBuilder {
             hash_masks: state.hash_masks,
             stored_in_database: state.stored_in_database,
             updated_branch_nodes: None,
+            all_branch_nodes: false,
             proof_retainer: None,
             rlp_buf: Vec::with_capacity(32),
         }
